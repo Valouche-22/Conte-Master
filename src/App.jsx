@@ -59,6 +59,9 @@ import {
 // ConteMaître — données : le conte, genre et structure / auteurs et classe
 // Renforcement court pour le partiel de français, savoir de référence disciplinaire.
 // ============================================================================
+// ConteMaître — données : le conte, genre et structure / auteurs et classe
+// Renforcement court pour le partiel de français, savoir de référence disciplinaire.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -326,7 +329,7 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "Ce qu'est un conte",
-        "body": "• RÉCIT BREF, souvent d'origine ORALE, transmis avant d'être écrit.\n• MERVEILLEUX accepté sans explication : fées, ogres, objets magiques, personne ne s'en étonne.\n• PERSONNAGES TYPÉS : héros, méchant, adjuvant, peu de psychologie.\n• FORMULES : « Il était une fois » ouvre, « Ils vécurent heureux » ferme.\n• MORALE explicite, comme chez Perrault, ou implicite dans la fin heureuse.",
+        "body": "Un conte, c'est une histoire courte où le merveilleux est normal.\n\n• Récit bref : une intrigue simple, centrée sur l'action.\n• Origine orale : transmis de bouche à oreille avant d'être écrit.\n• Merveilleux accepté : fées, ogres, objets magiques.\n• Personne ne s'en étonne, rien n'est expliqué.\n• Personnages typés : le héros, le méchant, l'adjuvant.\n• On les reconnaît tout de suite, avec peu de psychologie.\n• Formules rituelles : « Il était une fois » pour ouvrir,\n« Ils vécurent heureux » pour fermer.\n• Morale explicite, comme chez Perrault,\nou implicite dans la fin heureuse.\n\nÀ retenir : bref, oral, merveilleux accepté, personnages typés.",
         "tip": "Bref, oral, merveilleux, typé : les quatre mots du conte."
       },
       {
@@ -447,14 +450,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_definition",
         "title": "Exercice sur ardoise — Définir le conte",
-        "prompt": "Écris de mémoire une définition complète du conte, en quatre éléments au moins.",
+        "prompt": "Sur ton ardoise, définis le conte de mémoire, en 4 points : 1) sa forme et son origine ; 2) la place du merveilleux ; 3) ses personnages et son intrigue ; 4) ses formules et sa morale.",
         "checklist": [
-          "Récit bref, souvent d'origine orale",
-          "Merveilleux accepté sans explication",
-          "Personnages typés, intrigue simple",
-          "Formules d'ouverture et de clôture, morale"
+          "1. Récit bref, souvent d'origine orale",
+          "2. Merveilleux accepté sans explication, personne ne s'en étonne",
+          "3. Personnages typés (héros, méchant, adjuvant), intrigue simple",
+          "4. Formules d'ouverture et de clôture, morale explicite ou implicite"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Quatre points, dans l'ordre du mémo : forme, merveilleux, personnages, formules."
       }
     ]
   },
@@ -466,8 +469,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Ne pas confondre",
-        "body": "• FABLE : récit bref, souvent en vers, animaux, MORALE EXPLICITE. La Fontaine.\n• NOUVELLE : récit bref RÉALISTE, un événement, souvent une chute.\n• MYTHE : récit SACRÉ, origine du monde et des dieux. Prométhée.\n• LÉGENDE : lieu ou personnage RÉEL, histoire déformée par la transmission.\n• Sous-genres du conte : merveilleux ou de fées, ÉTIOLOGIQUE ou du pourquoi, RANDONNÉE à répétition cumulative, AVERTISSEMENT qui met en garde.",
+        "title": "Conte et genres voisins : ne pas confondre",
+        "body": "Chaque genre voisin a un trait qui le sépare du conte.\n\n• Fable : récit bref, souvent en vers, avec des animaux.\n• Sa morale est explicite. Exemple : La Fontaine.\n• Nouvelle : récit bref et réaliste, un seul événement,\nsouvent une chute à la fin.\n• Mythe : récit sacré, origine du monde et des dieux.\nExemple : Prométhée.\n• Légende : un lieu ou un personnage réel,\ndont l'histoire est déformée par la transmission.\n\nLes sous-genres du conte, eux :\n• Merveilleux, ou conte de fées.\n• Étiologique, ou conte du pourquoi : il explique une origine.\n• Randonnée : répétition cumulative, les éléments s'accumulent.\n• Avertissement : il met en garde contre un danger.\n\nÀ retenir : fable = morale, nouvelle = réaliste, mythe = sacré, légende = ancrée dans le réel.",
         "tip": "Fable morale, nouvelle réaliste, mythe sacré, légende ancrée."
       },
       {
@@ -588,14 +591,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_distinctions",
         "title": "Exercice sur ardoise — Genres voisins",
-        "prompt": "Écris de mémoire ce qui distingue fable, nouvelle, mythe et légende du conte, un trait chacun.",
+        "prompt": "Sur ton ardoise, écris de mémoire, en 4 points, le trait qui distingue chaque genre du conte : 1) la fable ; 2) la nouvelle ; 3) le mythe ; 4) la légende. Un trait par genre, pas davantage.",
         "checklist": [
-          "Fable : morale explicite, souvent en vers, animaux",
-          "Nouvelle : bref et réaliste, chute",
-          "Mythe : sacré, origine du monde",
-          "Légende : lieu ou personnage réel déformé"
+          "1. Fable : morale explicite, souvent en vers, animaux (La Fontaine)",
+          "2. Nouvelle : récit bref et réaliste, souvent une chute",
+          "3. Mythe : récit sacré, origine du monde et des dieux",
+          "4. Légende : lieu ou personnage réel, histoire déformée par la transmission"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Un seul trait distinctif par genre : morale, réaliste, sacré, réel déformé."
       }
     ]
   },
@@ -607,8 +610,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Les cinq temps",
-        "body": "• SITUATION INITIALE : équilibre de départ, présentation, souvent à l'imparfait.\n• ÉLÉMENT PERTURBATEUR : événement qui rompt l'équilibre et lance l'action.\n• PÉRIPÉTIES : actions, rencontres, épreuves du héros.\n• ÉLÉMENT DE RÉSOLUTION : ce qui dénoue l'intrigue, ruse ou objet magique.\n• SITUATION FINALE : nouvel équilibre, le plus souvent heureux.\nRepères : « il était une fois », « mais, un jour », « alors », « enfin ».",
+        "title": "Les cinq temps du schéma narratif",
+        "body": "Un conte avance en cinq temps, toujours dans le même ordre.\n\n• 1. Situation initiale : l'équilibre de départ.\nOn présente les personnages, souvent à l'imparfait.\n• 2. Élément perturbateur : un événement rompt l'équilibre.\nC'est lui qui lance l'action.\n• 3. Péripéties : les actions, rencontres et épreuves du héros.\n• 4. Élément de résolution : ce qui dénoue l'intrigue,\npar exemple une ruse ou un objet magique.\n• 5. Situation finale : un nouvel équilibre,\nle plus souvent heureux.\n\n• Mots-repères : « il était une fois », « mais, un jour »,\n« alors », « enfin ».\n\nÀ retenir : initiale, perturbateur, péripéties, résolution, finale.",
         "tip": "Initiale, perturbateur, péripéties, résolution, finale."
       },
       {
@@ -729,13 +732,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_schema",
         "title": "Exercice sur ardoise — Schéma narratif d'un conte",
-        "prompt": "Écris de mémoire les cinq temps du schéma narratif, puis applique-les à un conte que tu connais, un élément par temps.",
+        "prompt": "Sur ton ardoise : 1) écris de mémoire les trois premiers temps du schéma narratif, dans l'ordre ; 2) écris les deux derniers temps, dans l'ordre ; 3) choisis un conte que tu connais et donne un élément précis pour chacun des cinq temps.",
         "checklist": [
-          "Situation initiale, élément perturbateur, péripéties",
-          "Élément de résolution, situation finale",
-          "Un exemple précis par temps, dans le conte choisi"
+          "1. Situation initiale, élément perturbateur, péripéties (dans cet ordre)",
+          "2. Élément de résolution, situation finale (dans cet ordre)",
+          "3. Un élément précis par temps, dans le conte choisi"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "D'abord les cinq temps dans l'ordre, ensuite un exemple par temps, dans un seul conte."
       }
     ]
   },
@@ -747,8 +750,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Greimas et Propp",
-        "body": "• SCHÉMA ACTANTIEL de Greimas, six actants : SUJET qui cherche un OBJET, DESTINATEUR qui envoie, DESTINATAIRE qui bénéficie, ADJUVANT qui aide, OPPOSANT qui fait obstacle.\n• Vladimir PROPP, Morphologie du conte, 1928 : TRENTE ET UNE FONCTIONS, actions récurrentes comme interdiction, transgression, épreuve, objet magique, victoire.\n• SEPT SPHÈRES D'ACTION : agresseur, donateur, auxiliaire, princesse recherchée, mandateur, héros, faux héros.",
+        "title": "Greimas et Propp : qui fait quoi ?",
+        "body": "Deux outils pour analyser un conte : les rôles (Greimas) et les actions (Propp).\n\nLe schéma actantiel de Greimas compte six actants :\n• Le sujet cherche un objet.\n• Le destinateur envoie le sujet ; le destinataire en bénéficie.\n• L'adjuvant aide le sujet ; l'opposant lui fait obstacle.\n• Exemple, Cendrillon : sujet = Cendrillon,\nadjuvant = la bonne fée, opposants = la marâtre et les sœurs.\n\nVladimir Propp, Morphologie du conte (1928) :\n• Il repère 31 fonctions : des actions qui reviennent\nd'un conte à l'autre.\n• Exemples : interdiction, transgression, épreuve,\nobjet magique, victoire.\n• Il repère aussi 7 sphères d'action : agresseur, donateur,\nauxiliaire, princesse recherchée, mandateur, héros, faux héros.\n\nÀ retenir : Greimas = 6 actants, Propp (1928) = 31 fonctions et 7 sphères.",
         "tip": "Greimas six actants, Propp 31 fonctions, 7 sphères."
       },
       {
@@ -869,13 +872,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_actantiel",
         "title": "Exercice sur ardoise — Actants et Propp",
-        "prompt": "Écris de mémoire les six actants de Greimas, puis ce que Propp a repéré en 1928.",
+        "prompt": "Sur ton ardoise, en 3 points : 1) écris de mémoire les six actants de Greimas ; 2) donne l'auteur, le titre et la date de l'ouvrage de Propp ; 3) écris les deux nombres qu'il a repérés dans les contes.",
         "checklist": [
-          "Sujet, objet, destinateur, destinataire, adjuvant, opposant",
-          "Propp, Morphologie du conte, 1928",
-          "31 fonctions, 7 sphères d'action"
+          "1. Les six actants : sujet, objet, destinateur, destinataire, adjuvant, opposant",
+          "2. Vladimir Propp, Morphologie du conte, 1928",
+          "3. 31 fonctions et 7 sphères d'action"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Greimas = les rôles (6 actants) ; Propp = les actions (31 fonctions, 7 sphères)."
       }
     ]
   },
@@ -887,8 +890,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 5",
-        "title": "Personnages et versions",
-        "body": "• HÉROS souvent humble, cadet ou petit, triomphe par la ruse ou le courage.\n• DONATEUR : remet l'OBJET MAGIQUE après une épreuve. OPPOSANT : ogre, marâtre, loup.\n• RÉPÉTITION PAR TROIS : trois frères, trois épreuves, le troisième est le bon. Rythme de l'oralité.\n• Temps et lieu INDÉTERMINÉS, imparfait pour le décor, passé simple pour l'action.\n• VERSIONS : pas de version unique. Perrault 1697, Chaperon rouge mangé et moralité ; Grimm, chasseur et sauvetage.",
+        "title": "Personnages, motifs et versions",
+        "body": "Les mêmes personnages et motifs reviennent d'un conte à l'autre,\nmais chaque version raconte l'histoire à sa façon.\n\n• Le héros est souvent humble, cadet ou petit.\n• Il triomphe par la ruse ou le courage, pas par la force.\n• Le donateur remet l'objet magique, après une épreuve.\n• L'opposant fait obstacle : ogre, marâtre, loup.\n• Répétition par trois : trois frères, trois épreuves,\net le troisième est le bon. C'est le rythme de l'oralité.\n• Temps et lieu indéterminés : on ne sait ni où, ni quand.\n• Imparfait pour le décor, passé simple pour l'action.\n\n• Il n'y a pas de version unique d'un conte.\n• Perrault (1697) : le Chaperon rouge est mangé, puis une moralité.\n• Grimm : le chasseur intervient et sauve la fillette.\n\nÀ retenir : héros rusé, objet magique, répétition par trois, versions multiples.",
         "tip": "Héros rusé, objet magique, par trois, versions multiples."
       },
       {
@@ -1009,13 +1012,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_versions",
         "title": "Exercice sur ardoise — Deux versions du Chaperon rouge",
-        "prompt": "Écris de mémoire la différence entre la fin de Perrault et celle des Grimm, avec les dates.",
+        "prompt": "Sur ton ardoise, compare les deux fins du Petit Chaperon rouge, en 3 points : 1) la fin chez Perrault, avec sa date ; 2) la fin chez les Grimm, avec leur date ; 3) ce que cette différence montre sur les versions d'un conte.",
         "checklist": [
-          "Perrault, 1697 : fillette mangée, moralité en vers",
-          "Grimm, 1812 : chasseur, sauvetage, fin heureuse",
-          "Pas de version unique : tradition orale, adaptations"
+          "1. Perrault, 1697 : la fillette est mangée, moralité en vers",
+          "2. Grimm, 1812 : le chasseur intervient, sauvetage, fin heureuse",
+          "3. Pas de version unique : tradition orale, chaque version adapte le récit"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Deux fins opposées : mangée chez Perrault (1697), sauvée chez les Grimm (1812)."
       }
     ]
   }
@@ -1905,7 +1908,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "Perrault, 1697",
-        "body": "• Charles PERRAULT, Histoires ou contes du temps passé, 1697, dits Contes de ma mère l'Oye.\n• Contes : Petit Chaperon rouge, Cendrillon, Belle au bois dormant, Petit Poucet, Barbe bleue, Chat botté.\n• MORALITÉS en vers à la fin, souvent ironiques, public de COUR autant qu'enfants.\n• Madame D'AULNOY, Contes de fées à la même époque, popularise l'expression « conte de fées ».",
+        "body": "Perrault fixe par écrit des contes venus de l'oral, pour la cour.\n\n• Charles Perrault publie en 1697 :\nHistoires ou contes du temps passé.\n• On les appelle aussi Contes de ma mère l'Oye.\n• Ses contes connus : Petit Chaperon rouge, Cendrillon,\nBelle au bois dormant, Petit Poucet, Barbe bleue, Chat botté.\n• Chaque conte se termine par une moralité en vers,\nsouvent ironique.\n• Son public : la cour, autant que les enfants.\n\n• À la même époque, Madame d'Aulnoy publie ses Contes de fées.\n• C'est elle qui popularise l'expression « conte de fées ».\n\nÀ retenir : Perrault, 1697, moralités en vers, public de cour ; d'Aulnoy, « conte de fées ».",
         "tip": "Perrault 1697, moralités, cour ; d'Aulnoy, conte de fées."
       },
       {
@@ -2026,13 +2029,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_perrault",
         "title": "Exercice sur ardoise — Perrault",
-        "prompt": "Écris de mémoire : date, titre du recueil de Perrault, quatre contes, et la particularité de ses fins.",
+        "prompt": "Sur ton ardoise, sur Perrault, en 3 points : 1) la date et le titre de son recueil ; 2) quatre de ses contes ; 3) la particularité de ses fins et son public.",
         "checklist": [
-          "1697, Histoires ou contes du temps passé",
-          "Chaperon rouge, Cendrillon, Poucet, Barbe bleue, Chat botté",
-          "Moralités en vers, public de cour"
+          "1. 1697, Histoires ou contes du temps passé (Contes de ma mère l'Oye)",
+          "2. Quatre contes, par exemple Chaperon rouge, Cendrillon, Petit Poucet, Barbe bleue",
+          "3. Moralités en vers à la fin, public de cour autant qu'enfants"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Date, recueil, quatre contes, moralités : rien de plus n'est demandé."
       }
     ]
   },
@@ -2044,8 +2047,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Grimm 1812, Andersen XIXe",
-        "body": "• Frères GRIMM, Contes de l'enfance et du foyer, 1812 : COLLECTAGE de contes oraux allemands, réécrits pour un public familial. Blanche-Neige, Hansel et Gretel, Raiponce.\n• Hans Christian ANDERSEN, Danois du XIXe siècle : contes littéraires INVENTÉS, signés, souvent mélancoliques. La Petite Sirène, Le Vilain Petit Canard, La Reine des neiges.\n• Collecter et réécrire l'oral, ou inventer : deux rapports à l'auteur.",
+        "title": "Grimm (1812) et Andersen (XIXe siècle)",
+        "body": "Grimm et Andersen n'écrivent pas leurs contes de la même façon :\nles uns collectent, l'autre invente.\n\n• Les frères Grimm publient en 1812 :\nContes de l'enfance et du foyer.\n• Ils collectent des contes oraux allemands,\npuis les réécrivent pour un public familial.\n• Exemples : Blanche-Neige, Hansel et Gretel, Raiponce.\n\n• Hans Christian Andersen est danois, au XIXe siècle.\n• Ses contes sont littéraires : inventés et signés par lui.\n• Ils sont souvent mélancoliques.\n• Exemples : La Petite Sirène, Le Vilain Petit Canard,\nLa Reine des neiges.\n\nÀ retenir : Grimm (1812) collectent et réécrivent l'oral ; Andersen invente.",
         "tip": "Grimm collectent, Andersen invente."
       },
       {
@@ -2166,13 +2169,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_grimm_andersen",
         "title": "Exercice sur ardoise — Grimm et Andersen",
-        "prompt": "Écris de mémoire : dates, recueils ou œuvres, et la différence entre Grimm et Andersen.",
+        "prompt": "Sur ton ardoise, en 3 points : 1) les Grimm : date, titre du recueil et leur façon de travailler ; 2) Andersen : siècle et sa façon de travailler ; 3) deux exemples de contes pour chacun.",
         "checklist": [
-          "Grimm, 1812, Contes de l'enfance et du foyer, collectage",
-          "Andersen, XIXe siècle, contes inventés, mélancoliques",
-          "Blanche-Neige, Hansel ; Petite Sirène, Vilain Petit Canard"
+          "1. Grimm, 1812, Contes de l'enfance et du foyer : collectage de contes oraux, réécrits pour les familles",
+          "2. Andersen, XIXe siècle : contes littéraires inventés et signés, souvent mélancoliques",
+          "3. Exemples : Blanche-Neige et Hansel et Gretel (Grimm) ; La Petite Sirène et Le Vilain Petit Canard (Andersen)"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Le contraste à écrire : les Grimm collectent, Andersen invente."
       }
     ]
   },
@@ -2185,7 +2188,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 3",
         "title": "À quoi sert le conte ?",
-        "body": "• TRANSMISSION : culture et références communes, personnages connus de tous.\n• ÉDUCATION MORALE : héros récompensé, méchant puni, leçon montrée ou formulée.\n• EXPLICATION du monde : contes du pourquoi, origine des phénomènes.\n• CATHARSIS : Bruno BETTELHEIM, Psychanalyse des contes de fées, 1976. Le conte aide l'enfant à traverser ses peurs, abandon, dévoration, jalousie, dans la sécurité du récit.",
+        "body": "Le conte sert à quatre choses : transmettre, éduquer, expliquer, rassurer.\n\n• 1. Transmission : une culture et des références communes.\nLes personnages sont connus de tous.\n• 2. Éducation morale : le héros est récompensé,\nle méchant est puni. La leçon est montrée ou formulée.\n• 3. Explication du monde : les contes du pourquoi\ndonnent une origine aux phénomènes.\n• 4. Catharsis : traverser ses peurs en sécurité, dans le récit.\n• Bruno Bettelheim, Psychanalyse des contes de fées (1976) :\nle conte aide l'enfant face à l'abandon, à la dévoration,\nà la jalousie.\n\nÀ retenir : transmettre, éduquer, expliquer, rassurer (Bettelheim, 1976).",
         "tip": "Transmettre, éduquer, expliquer, rassurer."
       },
       {
@@ -2306,13 +2309,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_fonctions",
         "title": "Exercice sur ardoise — Fonctions du conte",
-        "prompt": "Écris de mémoire les quatre fonctions du conte, avec un exemple pour chacune.",
+        "prompt": "Sur ton ardoise, écris de mémoire les quatre fonctions du conte, en 3 points : 1) les deux premières fonctions, avec un exemple pour chacune ; 2) la troisième fonction, avec un exemple ; 3) la quatrième fonction, avec son auteur et sa date.",
         "checklist": [
-          "Transmission culturelle, éducation morale",
-          "Explication du monde, contes du pourquoi",
-          "Catharsis des peurs, Bettelheim 1976, un exemple par fonction"
+          "1. Transmission (culture et références communes) et éducation morale (héros récompensé, méchant puni), un exemple pour chacune",
+          "2. Explication du monde : contes du pourquoi, origine des phénomènes, avec un exemple",
+          "3. Catharsis : traverser ses peurs dans la sécurité du récit, Bettelheim, Psychanalyse des contes de fées, 1976"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Transmettre, éduquer, expliquer, rassurer : quatre verbes, dans cet ordre."
       }
     ]
   },
@@ -2325,7 +2328,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 4",
         "title": "Le conte en classe",
-        "body": "• LECTURE OFFERTE : l'enseignant lit, plaisir, vocabulaire, imprégnation.\n• COMPRÉHENSION : personnages, buts, cinq temps du schéma narratif, formules, répétitions.\n• PRODUCTION D'ÉCRIT : suite, autre fin, autre point de vue, DÉTOURNEMENT et parodie d'un conte connu.\n• RÉSEAU DE CONTES : plusieurs versions d'un même récit, comparer Perrault et Grimm, culture commune.\n• VIGILANCE : fins violentes d'origine, versions édulcorées, stéréotypes à discuter.",
+        "body": "En classe, le conte se lit, se comprend, s'écrit et se compare.\n\n• Lecture offerte : l'enseignant lit à voix haute.\nPlaisir, vocabulaire nouveau, imprégnation.\n• Compréhension : repérer les personnages et leurs buts,\nles cinq temps du schéma narratif, les formules, les répétitions.\n• Production d'écrit : inventer une suite, une autre fin,\nun autre point de vue.\n• Détournement : parodier un conte connu des élèves.\n• Réseau de contes : lire plusieurs versions d'un même récit,\npar exemple comparer Perrault et Grimm.\nCela construit une culture commune.\n\n• Vigilance : les fins d'origine sont parfois violentes,\nles versions édulcorées les adoucissent,\net les stéréotypes sont à discuter avec les élèves.\n\nÀ retenir : lire, comprendre, écrire, comparer, discuter.",
         "tip": "Lire, comprendre, écrire, comparer, discuter."
       },
       {
@@ -2446,13 +2449,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_ecole",
         "title": "Exercice sur ardoise — Le conte à l'école",
-        "prompt": "Écris un court paragraphe argumenté : à quoi sert le conte à l'école primaire ? Trois arguments, un exemple chacun.",
+        "prompt": "Sur ton ardoise, écris un court paragraphe argumenté : à quoi sert le conte à l'école primaire ? Trois arguments, un exemple par argument : 1) lire et comprendre ; 2) écrire et comparer ; 3) le point de vigilance à garder en classe.",
         "checklist": [
-          "Lecture offerte et compréhension, schéma narratif",
-          "Production d'écrit, détournement, réseau de versions",
-          "Vigilance : violence des versions, stéréotypes à discuter"
+          "1. Lecture offerte (plaisir, vocabulaire) et compréhension (personnages, schéma narratif), avec un exemple",
+          "2. Production d'écrit (suite, autre fin, détournement) et réseau de versions (comparer Perrault et Grimm), avec un exemple",
+          "3. Vigilance : fins violentes des versions d'origine, stéréotypes à discuter, avec un exemple"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Trois arguments seulement : lire/comprendre, écrire/comparer, rester vigilant."
       }
     ]
   },
@@ -2465,7 +2468,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 5",
         "title": "Merveilleux et culture commune",
-        "body": "• FORMULES : « Il était une fois » ouvre, « Ils vécurent heureux » ferme. Temps et lieu INDÉTERMINÉS.\n• IMPARFAIT : décor et habitudes. PASSÉ SIMPLE : actions qui avancent.\n• MERVEILLEUX accepté, contre FANTASTIQUE où le surnaturel inquiète et fait douter.\n• CULTURE COMMUNE : références partagées, allusions, détournements.\n• VALEURS et STÉRÉOTYPES : courage et ruse du petit, mais princesse passive et marâtre méchante à interroger.",
+        "body": "Le conte a ses formules, ses temps de récit et ses références partagées.\n\n• Formule d'ouverture : « Il était une fois ».\n• Formule de clôture : « Ils vécurent heureux ».\n• Temps et lieu indéterminés : ni date, ni lieu précis.\n• Imparfait : le décor et les habitudes.\n• Passé simple : les actions qui font avancer l'histoire.\n\n• Merveilleux : le surnaturel est accepté, sans étonnement.\n• Fantastique, au contraire : le surnaturel inquiète et fait douter.\n\n• Culture commune : des références partagées par tous,\nqui permettent de comprendre allusions et détournements.\n• Valeurs transmises : le courage et la ruse du petit.\n• Stéréotypes à interroger : la princesse passive,\nla marâtre méchante.\n\nÀ retenir : formules, imparfait / passé simple, merveilleux accepté, culture commune, recul critique.",
         "tip": "Formules, temps, merveilleux, culture, recul critique."
       },
       {
@@ -2586,13 +2589,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "conte_culture",
         "title": "Exercice sur ardoise — Culture et valeurs",
-        "prompt": "Écris de mémoire : deux formules du conte, le rôle des deux temps du récit, et un stéréotype à interroger en classe.",
+        "prompt": "Sur ton ardoise, en 3 points : 1) les deux formules du conte, ouverture et clôture ; 2) le rôle de l'imparfait et celui du passé simple ; 3) un stéréotype du conte à interroger en classe.",
         "checklist": [
-          "Il était une fois, ils vécurent heureux",
-          "Imparfait décor, passé simple actions",
-          "Princesse passive ou marâtre méchante, à discuter"
+          "1. « Il était une fois » (ouverture) et « Ils vécurent heureux » (clôture)",
+          "2. Imparfait : décor et habitudes ; passé simple : actions qui avancent",
+          "3. Un stéréotype à discuter : princesse passive ou marâtre méchante"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Formules, deux temps, un stéréotype : trois réponses courtes suffisent."
       }
     ]
   }
@@ -5224,7 +5227,7 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
                   )}
                 </div>
 
-                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed">{card.prompt}</p>
+                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed whitespace-pre-line">{card.prompt}</p>
 
                 {!ardoiseRevealed ? (
                   <button
